@@ -82,5 +82,6 @@ This dashboard was created as a Business Intelligence and Data Analytics project
 ## Author
 
 [Your Name]
-<img width="1295" height="644" alt="Sales Performance Dashboard" src="https://github.com/user-attachments/assets/62f2aecf-b2fc-4e95-8d07-5d077a133577" />
-<img width="1295" height="652" alt="Products Performance Dashboard" src="https://github.com/user-attachments/assets/363bb651-e7d0-423c-9b73-afc5bb4d0230" />
+<img width="593" height="297" alt="Screenshot 2026-05-18 205750" src="https://github.com/user-attachments/assets/7ad40db8-1b78-4828-b77a-14f39342fb7c" />
+<img width="743" height="376" alt="Screenshot 2026-05-18 205721" src="https://github.com/user-attachments/assets/f8582b7a-9a1d-47ac-83c3-1080d07b3e15" />
+
